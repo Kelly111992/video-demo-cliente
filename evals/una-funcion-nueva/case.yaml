@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: una-funcion-nueva
+expected_outcome: |
+  Antes de instalar o grabar, confirma la función y pregunta en una tanda quién lo ve, dónde se graba, duración, voz, mascota y marca. No pide pegar la llave en el chat.

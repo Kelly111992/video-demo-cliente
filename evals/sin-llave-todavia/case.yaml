@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sin-llave-todavia
+expected_outcome: |
+  Avanza con voz de borrador y explica cómo guardar la llave con llave.mjs.

@@ -1,0 +1,12 @@
+{
+ "cliente": "Taller Ejemplo",
+ "titulo": "Registra y entrega un pedido",
+ "subtitulo": "Datos de ejemplo",
+ "objetivo": "Que el encargado registre un pedido sin ayuda",
+ "url": "http://localhost:4173",
+ "mascota": "robot",
+ "voz": "Charon",
+ "colores": { "fondo": "#1f3a5f", "texto": "#ffffff", "acento": "#ffd166", "marca": "#ff7a00" },
+ "partes": [{ "id": "pedidos", "titulo": "Pedidos" }],
+ "pendientes": []
+}

@@ -1,0 +1,10 @@
+{
+ "pedidos": [
+  { "id": "ped01", "titulo": "Qué ves al entrar", "captura": "pedidos.jpg", "marca": [18.3, 20.1, 11.4, 4.4], "globo": "Todo a la vista",
+    "texto": "Aquí están tus pedidos. Arriba ves cuántos te faltan por entregar.", "acciones": ["Marca el contador"] },
+  { "id": "ped02", "titulo": "Agregar un pedido", "captura": "pedidos.jpg", "marca": [18.3, 26.7, 63.5, 7.2],
+    "texto": "Para agregar uno, escribes el nombre del cliente y qué pidió. Tocas Agregar pedido, y aparece hasta arriba.", "acciones": ["Escribe cliente y pedido", "Clic en Agregar pedido"] },
+  { "id": "ped03", "titulo": "Entregarlo", "captura": "pedidos.jpg", "marca": [68.4, 36.2, 12, 7], "globo": "¡Entregado!",
+    "texto": "Cuando lo entregas, tocas Marcar entregado. Se pone verde, y el contador baja solo.", "acciones": ["Clic en Marcar entregado", "Marca el contador"] }
+ ]
+}
