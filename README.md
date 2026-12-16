@@ -1,5 +1,7 @@
 # video-demo-cliente
 
+*[Read in English](README.en.md)*
+
 Skill para Claude Code que hace videos de tus apps para enseñárselos al cliente: la app real en uso, con voz en español, subtítulos, recuadros sobre lo importante y portada. Tú dices qué quieres explicar; Claude escribe el guion, graba y arma el video.
 
 ## Instalar (una vez)
@@ -52,3 +54,6 @@ Sale un video de 25 segundos, sin voz, en `salida/`.
 
 ## Qué hay aquí
 `SKILL.md` son las instrucciones para Claude, `references/` el detalle, `scripts/` los programas que se copian a cada video y `assets/ejemplo/` una app de prueba con datos inventados.
+
+## Licencia
+[MIT](LICENSE): cualquiera puede usarla, cambiarla y compartirla, siempre que conserve el aviso de autoría.
