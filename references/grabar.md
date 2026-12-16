@@ -38,4 +38,4 @@ Cada parte es un archivo `partes/<parte>.mjs` que llama a `grabar({ parte, inici
 - La primera toma puede ir lenta mientras la base "despierta". Repítela antes de cambiar tiempos.
 
 ## Mascota propia
-En `video.json`, `"mascota": "mascota.svg"` (o `.png`). Con PNG se mueve un poco al hablar. Con SVG de `viewBox="0 0 200 230"` cobra vida si sus piezas llevan estas clases: `boca` (una `ellipse`), `sonrisa`, `ojo`, `brillo` y `brazo` (que nazca en el punto 150,138 apuntando a la derecha y vaya al final del archivo, para que quede por encima). `motor/robot.svg` sirve de modelo. Que voz y personaje combinen, y que la persona tenga derecho a usar ese dibujo.
+En `video.json`, `"mascota": "mascota.svg"` (o `.png`). Con PNG se mueve un poco al hablar. Con SVG de `viewBox="0 0 200 230"` cobra vida si sus piezas llevan estas clases: `boca` (una `ellipse`), `sonrisa`, `ojo`, `brillo` y `brazo` (dibujado hacia la derecha desde el hombro, con `data-hombro="50,140"` para decir dónde está; conviene el brazo izquierdo, porque la mascota va en la esquina derecha). `motor/robot.svg` sirve de modelo. Que voz y personaje combinen, y que la persona tenga derecho a usar ese dibujo.

@@ -43,6 +43,13 @@
   };
   window.__globo = (t, ms = 2500) => { const g = $("v-globo"); if (!g) return; g.textContent = t; g.classList.add("ve"); clearTimeout(window.__globoT); window.__globoT = setTimeout(() => g.classList.remove("ve"), ms); };
   window.__sello = (t) => { const s = $("v-sello") ?? nuevo("v-sello"); if (t) s.textContent = t; s.classList.toggle("ve", !!t); };
-  window.__apuntar = (x, y) => { const b = masc(".brazo"); if (!b) return; if (x == null) { b.style.transform = "rotate(60deg)"; return; } const r = $("v-masc").getBoundingClientRect(); b.style.transform = `rotate(${Math.atan2(y - (r.top + 0.6 * r.height), x - (r.left + 0.75 * r.width))}rad)`; };
+  // El brazo se dibuja hacia la derecha y gira desde el hombro (data-hombro="x,y"; si no lo trae, 150,138).
+  window.__apuntar = (x, y) => {
+    const b = masc(".brazo"); if (!b) return; const [hx, hy] = (b.dataset.hombro ?? "150,138").split(",").map(Number); b.style.transformOrigin = `${hx}px ${hy}px`;
+    if (x == null) { b.style.transform = `rotate(${hx < 100 ? 115 : 60}deg)`; return; }
+    const r = $("v-masc").getBoundingClientRect(); let g = Math.atan2(y - (r.top + (hy / 230) * r.height), x - (r.left + (hx / 200) * r.width));
+    if (hx < 100 && g < 0) g += 2 * Math.PI;   // gira por fuera, no por encima de la cara
+    b.style.transform = `rotate(${g}rad)`;
+  };
   document.addEventListener("DOMContentLoaded", instalar); if (document.readyState !== "loading") instalar();
 })();
